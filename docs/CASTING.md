@@ -17,6 +17,12 @@ On the receiver, **Fit** preserves the full picture, **Fill** crops to the frame
 
 Google's sender SDK handles Google Cast discovery/session setup. DLNA discovery only requests MediaRenderer devices and uses an advertised AVTransport service; there are no guessed vendor endpoints, logins or hidden receiver installations. Amazon Fling is retired; Matter Casting and a dedicated Fire TV receiver are not integrated. Roku's published ECP rules disallow third-party mobile ECP commands, so Velixio does not issue them.
 
+## Troubleshoot browser pairing
+
+- If the receiver cannot open the address, check that both devices are on the same local network. A guest Wi-Fi network can isolate devices. Enter the exact address shown on the phone, including the port.
+- If the receiver opens the page but rejects the code, reopen the browser-pairing panel on the phone and enter the new code. Each code expires after two minutes and works once.
+- If pairing succeeds but the video will not play, try starting playback manually in the receiver. If playback still fails, try the same session in a desktop browser to help distinguish a TV browser decoding limitation from a stream issue.
+
 ## Stream and network handling
 
 - Selects one RFC1918 IPv4 address on Wi-Fi/Ethernet and binds the media server to that address, never all interfaces. IPv6-only, VPN-only, cellular-only and cross-subnet receiver use are not supported.
