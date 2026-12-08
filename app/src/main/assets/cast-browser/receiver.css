@@ -9,16 +9,18 @@
 [hidden] { display: none !important; }
 body { margin: 0; padding: clamp(12px, 3vw, 40px); }
 main { width: min(100%, 1520px); margin: auto; }
-header { display: flex; align-items: baseline; gap: 14px; padding-bottom: 16px; }
+header { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 14px; row-gap: 4px; padding-bottom: 16px; }
 header strong { font-size: 1.5rem; letter-spacing: -.035em; }
 header span, footer { color: #abb5c7; font-size: .9rem; }
 #stage { overflow: hidden; border-radius: 16px; border: 1px solid #293243; background: #121925; }
-video { display: block; width: 100%; height: min(70vh, 56.25vw); min-height: 150px; background: #000; object-fit: contain; }
+video { display: block; width: 100%; height: min(70vh, 56.25vw); height: min(70dvh, 56.25vw); min-height: 150px; background: #000; object-fit: contain; }
 video[data-fit="cover"] { object-fit: cover; }
 video[data-fit="fill"] { object-fit: fill; }
 .toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 12px; }
 .toolbar label { color: #c5ccda; font-size: .9rem; }
 button, select {
+    min-width: 0;
+    max-width: 100%;
     min-height: 44px;
     border: 1px solid #3e4b60;
     border-radius: 8px;
@@ -35,5 +37,6 @@ button:focus-visible, select:focus-visible { outline: 3px solid #ffb39f; outline
 footer { margin-top: 12px; line-height: 1.45; }
 #stage:fullscreen { display: flex; flex-direction: column; border: none; border-radius: 0; }
 #stage:fullscreen video { flex: 1; height: 0; min-height: 0; }
+#stage:fullscreen { overflow-y: auto; }
 #stage:fullscreen .toolbar, #stage:fullscreen #status { flex-shrink: 0; }
 @media (max-width: 520px) { #full { margin-inline-start: 0; } }
