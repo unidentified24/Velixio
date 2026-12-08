@@ -34,6 +34,8 @@ Use JDK 17, Android SDK 35 and Gradle 8.9:
 ./gradlew :app:assembleDebug
 ```
 
+On Windows, run `.\gradlew.bat :app:assembleDebug` from PowerShell in the repository root. For the verification commands below, use `.\gradlew.bat` in place of `./gradlew`.
+
 The source builds without service credentials. Live streaming requires local connection profiles in `private/assets/` and runtime libraries in `private/engines/jniLibs/`. These directories are ignored by Git. See the [connection contract](docs/BACKEND.md) for configuration and packaging requirements.
 
 ## Verification
